@@ -1,0 +1,92 @@
+mkdir DOCS
+mkdir IMGS
+mkdir MUSIC
+ls
+ls -l
+cd DOCS
+touch readme.txt
+touch notas.txt
+touch borrame.txt
+ls
+ls -l
+chmod r-- readme.txt
+chmod 755 notas.txt
+chmod rwxr-xr-x borrame.txt
+ls -l
+stat readme.txt
+stat notas.txt
+rm borrame.txt
+ls
+mkdir DOCS_SUB
+cd DOCS_SUB
+touch sub1.txt
+touch sub2.txt
+touch sub3.txt
+ls -l
+cd ..
+ls
+cd ..
+pwd
+ls
+cd IMGS
+touch foto1.jpg
+touch foto2.jpg
+mkdir ALBUM
+cd ALBUM
+touch img1.png
+touch img2.png
+ls
+cd ..
+ls -l
+cd ..
+ls -l
+tree
+mkdir BORRAR
+cd BORRAR
+touch x.txt
+touch y.txt
+mkdir INNER
+cd INNER
+touch z.txt
+cd ..
+ls -l
+cd ..
+rm BORRAR
+rm -r BORRAR
+ls
+rmdir MUSIC
+ls
+mkdir VACIO
+rmdir VACIO
+ls
+cd /DOCS
+pwd
+ls
+cd /DOCS/DOCS_SUB
+pwd
+ls -l
+cd /
+pwd
+ls -l
+tree
+chmod rw- DOCS
+ls -l
+chmod 000 IMGS
+ls -l
+chmod 777 IMGS
+ls -l
+mkdir DUPLICADO
+mkdir DUPLICADO
+touch readme.txt
+cd NODIREXISTE
+rm NOEXISTE.txt
+rmdir NODIREXISTE
+chmod abc DOCS
+chmod 999 DOCS
+chmod rwq DOCS
+test_hilos
+ls
+cd /
+ls -l
+tree
+exit
